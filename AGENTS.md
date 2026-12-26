@@ -43,3 +43,4 @@ Locked rules and design decisions for this project. Keep changes consistent with
 - `README.md` is the full player/technical manual: rules, exact maths, constants, state machine, input, visuals, economy/strategy, bot results, tuning guide, and build commands. Keep it in sync with this file and `main.gd`.
 - `export_presets.cfg` defines the Godot Web export preset writing to `docs/index.html`; `docs/` holds the generated HTML5 build for GitHub Pages (`/docs` on `master`).
 - Repository: https://github.com/chimptalks/wedding-cake-run
+- Playable Web build: https://chimptalks.github.io/wedding-cake-run/

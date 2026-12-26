@@ -6,7 +6,7 @@ Everything is drawn with plain coloured rectangles and driven by simple arithmet
 
 - **Repository:** https://github.com/chimptalks/wedding-cake-run
 - **Locked rules and decisions:** [`AGENTS.md`](AGENTS.md)
-- **Playable web build:** `docs/index.html` (published via GitHub Pages; URL added below once live)
+- **Play now (Web):** https://chimptalks.github.io/wedding-cake-run/ — tap/click to play in a browser (published from `docs/index.html` via GitHub Pages).
 
 ---
 
