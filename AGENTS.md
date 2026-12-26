@@ -38,3 +38,8 @@ Locked rules and design decisions for this project. Keep changes consistent with
 - Skill = Gaussian tap timing error with sigma in seconds: beginner 0.18, average 0.09, expert 0.035 (fixed RNG seed 20261226). The bot reads `main.swing_speed()` so its timing matches the live game.
 - Bot aims each tap at the current stack centre (next sine crossing) plus the timing error; a run ends at Deliver (success) or complete miss (failure).
 - Metrics: success rate, average tiers reached at run end, average banked coins per run, and coins per minute (total banked coins / total simulated minutes, with 0.05 s allowed for the Deliver tap).
+
+## Documentation & deployment
+- `README.md` is the full player/technical manual: rules, exact maths, constants, state machine, input, visuals, economy/strategy, bot results, tuning guide, and build commands. Keep it in sync with this file and `main.gd`.
+- `export_presets.cfg` defines the Godot Web export preset writing to `docs/index.html`; `docs/` holds the generated HTML5 build for GitHub Pages (`/docs` on `master`).
+- Repository: https://github.com/chimptalks/wedding-cake-run
